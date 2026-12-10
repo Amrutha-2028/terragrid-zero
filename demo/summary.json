@@ -1,0 +1,1888 @@
+{
+ "regions": [
+  {
+   "region": "CISO",
+   "name": "California ISO",
+   "mae_model": 28.063289813570794,
+   "mae_persistence": 34.04870963096619,
+   "mae_avg7": 36.439497760117185,
+   "mae_linear": 29.827299699931984,
+   "gap_linear": 1.7640098863611906,
+   "gap_linear_ci95": [
+    0.1610666737718616,
+    3.431330498108386
+   ],
+   "gap": 5.985419817395392,
+   "gap_ci95": [
+    2.671263164332153,
+    9.667083608821464
+   ],
+   "gap_avg7": 8.376207946546383,
+   "gap_avg7_ci95": [
+    4.960114891366227,
+    12.00360333775135
+   ],
+   "band_coverage": 0.7128623188405797,
+   "midnight_extra_g": 78.02046482252042,
+   "midnight_extra_ci95": [
+    39.752039128179106,
+    114.32339854033101
+   ],
+   "midnight_share_better": 0.6630434782608695,
+   "regret_g": 107.01242662512736,
+   "share_right_window": 0.40217391304347827,
+   "n_days": 92,
+   "avg_g_kwh": 202.72679347826087,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "b_residual",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 8.580556502432188,
+   "pretest_ai_vs_avg7_ci95": [
+    -7.330876528542003,
+    24.03021276509986
+   ],
+   "v2_vs_v1_decision_g": -3.908766373344122,
+   "v2_vs_v1_decision_ci95": [
+    -30.241067823327107,
+    21.82634062062132
+   ],
+   "band_coverage_rolling": 0.7576992753623188,
+   "timer_g": 228.74335406759454,
+   "timer_ci95": [
+    166.69588635983615,
+    285.75352052108036
+   ],
+   "model_vs_avg7_decision_g": -16.843440180239394,
+   "model_vs_avg7_decision_ci95": [
+    -47.034260389908376,
+    11.997101858387964
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 28.477469660219956,
+   "forecast_kg_per_year_ci95": [
+    14.509494281785374,
+    41.728040467220815
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-16",
+     "capture_model": -1.5467159369639478,
+     "co2_start_kg": 3.8010459228515625,
+     "co2_model_kg": 3.843444140625,
+     "co2_oracle_kg": 3.7736341552734376
+    },
+    {
+     "issue_date": "2026-08-22",
+     "capture_model": -1.517489680632058,
+     "co2_start_kg": 3.0921591796874996,
+     "co2_model_kg": 3.22366640625,
+     "co2_oracle_kg": 3.0054981445312503
+    },
+    {
+     "issue_date": "2026-10-11",
+     "capture_model": -0.950483349099361,
+     "co2_start_kg": 2.805299047851562,
+     "co2_model_kg": 2.9155771728515627,
+     "co2_oracle_kg": 2.6892758422851566
+    }
+   ]
+  },
+  {
+   "region": "BPAT",
+   "name": "Bonneville Power (Northwest)",
+   "mae_model": 8.559327456975382,
+   "mae_persistence": 11.37021241153496,
+   "mae_avg7": 10.154856392809076,
+   "mae_linear": 9.121678099829513,
+   "gap_linear": 0.5623506428541308,
+   "gap_linear_ci95": [
+    -0.11283089711759323,
+    1.190935728298192
+   ],
+   "gap": 2.8108849545595773,
+   "gap_ci95": [
+    1.7120061384339074,
+    3.8983100552498677
+   ],
+   "gap_avg7": 1.595528935833695,
+   "gap_avg7_ci95": [
+    0.7200596808606275,
+    2.466615046878139
+   ],
+   "band_coverage": 0.751358695652174,
+   "midnight_extra_g": 147.69283860248066,
+   "midnight_extra_ci95": [
+    121.69616199078769,
+    173.15851469496025
+   ],
+   "midnight_share_better": 0.9021739130434783,
+   "regret_g": 26.30623467486838,
+   "share_right_window": 0.6956521739130435,
+   "n_days": 92,
+   "avg_g_kwh": 59.40870923913043,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "b_residual",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": -0.8639777102560365,
+   "pretest_ai_vs_avg7_ci95": [
+    -3.13162151327673,
+    1.487664281062359
+   ],
+   "v2_vs_v1_decision_g": 21.295181888082755,
+   "v2_vs_v1_decision_ci95": [
+    9.339405977414998,
+    34.35541493249975
+   ],
+   "band_coverage_rolling": 0.7817028985507246,
+   "timer_g": -152.46541731461247,
+   "timer_ci95": [
+    -179.0253242049011,
+    -127.2381885885157
+   ],
+   "model_vs_avg7_decision_g": -3.97675517538319,
+   "model_vs_avg7_decision_ci95": [
+    -13.45291276309801,
+    4.7975530292676805
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 53.90788608990544,
+   "forecast_kg_per_year_ci95": [
+    44.419099126637505,
+    63.20285786366049
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-09-25",
+     "capture_model": -4.9023293548767715,
+     "co2_start_kg": 0.3592578643798827,
+     "co2_model_kg": 0.36481766510009767,
+     "co2_oracle_kg": 0.35812375030517574
+    },
+    {
+     "issue_date": "2026-10-18",
+     "capture_model": -4.398028886144233,
+     "co2_start_kg": 0.8940284912109374,
+     "co2_model_kg": 0.9579260742187501,
+     "co2_oracle_kg": 0.8794998046874999
+    },
+    {
+     "issue_date": "2026-09-01",
+     "capture_model": -0.3235356187945134,
+     "co2_start_kg": 0.36884185638427724,
+     "co2_model_kg": 0.3730034088134766,
+     "co2_oracle_kg": 0.35597912292480466
+    }
+   ]
+  },
+  {
+   "region": "IPCO",
+   "name": "Idaho Power",
+   "mae_model": 16.81067852557137,
+   "mae_persistence": 22.82030507274296,
+   "mae_avg7": 20.198192960974097,
+   "mae_linear": 17.756017526776112,
+   "gap_linear": 0.9453390012047463,
+   "gap_linear_ci95": [
+    0.17448434910933394,
+    1.7180908639461587
+   ],
+   "gap": 6.009626547171595,
+   "gap_ci95": [
+    4.406606524851665,
+    7.671808841608778
+   ],
+   "gap_avg7": 3.387514435402733,
+   "gap_avg7_ci95": [
+    2.140826941045888,
+    4.742079341120917
+   ],
+   "band_coverage": 0.8917572463768116,
+   "midnight_extra_g": 445.42367945132054,
+   "midnight_extra_ci95": [
+    375.0792248004416,
+    512.1439440835039
+   ],
+   "midnight_share_better": 0.9347826086956522,
+   "regret_g": 35.892434692382814,
+   "share_right_window": 0.7608695652173914,
+   "n_days": 92,
+   "avg_g_kwh": 144.9776358695652,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "c_residual_plugin",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 5.451233261036413,
+   "pretest_ai_vs_avg7_ci95": [
+    -7.905684125783323,
+    19.495378906232
+   ],
+   "v2_vs_v1_decision_g": -3.296940148395036,
+   "v2_vs_v1_decision_ci95": [
+    -7.181933968585462,
+    -0.011926659293798587
+   ],
+   "band_coverage_rolling": 0.8029891304347826,
+   "timer_g": -452.4642650438394,
+   "timer_ci95": [
+    -518.4125644236028,
+    -383.79843280792255
+   ],
+   "model_vs_avg7_decision_g": -3.5945983886718738,
+   "model_vs_avg7_decision_ci95": [
+    -15.678128859478502,
+    7.0358326870462236
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 162.579642999732,
+   "forecast_kg_per_year_ci95": [
+    136.90391705216118,
+    186.93253959047894
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-11",
+     "capture_model": -4.655048012306558,
+     "co2_start_kg": 1.4700790283203122,
+     "co2_model_kg": 1.8315665771484375,
+     "co2_oracle_kg": 1.392424072265625
+    },
+    {
+     "issue_date": "2026-10-30",
+     "capture_model": -0.2635166559269328,
+     "co2_start_kg": 1.912629016113281,
+     "co2_model_kg": 2.1158527587890625,
+     "co2_oracle_kg": 1.1414301635742188
+    },
+    {
+     "issue_date": "2026-09-22",
+     "capture_model": -5.70717056836019e-13,
+     "co2_start_kg": 1.326244152832031,
+     "co2_model_kg": 1.3262441528320312,
+     "co2_oracle_kg": 1.3258550903320314
+    }
+   ]
+  },
+  {
+   "region": "NWMT",
+   "name": "NorthWestern Energy (Montana)",
+   "mae_model": 70.35005102675105,
+   "mae_persistence": 97.91563340891962,
+   "mae_avg7": 81.10886254912825,
+   "mae_linear": 71.09571528064629,
+   "gap_linear": 0.7456642538952302,
+   "gap_linear_ci95": [
+    -2.985465073779698,
+    4.133214312126417
+   ],
+   "gap": 27.56558238216856,
+   "gap_ci95": [
+    18.844007874924703,
+    35.96048230066994
+   ],
+   "gap_avg7": 10.758811522377187,
+   "gap_avg7_ci95": [
+    5.94097320836147,
+    15.290261632253788
+   ],
+   "band_coverage": 0.7336956521739131,
+   "midnight_extra_g": 202.14305181088642,
+   "midnight_extra_ci95": [
+    73.2032063757853,
+    335.0814287268596
+   ],
+   "midnight_share_better": 0.5760869565217391,
+   "regret_g": 551.8939238175102,
+   "share_right_window": 0.15217391304347827,
+   "n_days": 92,
+   "avg_g_kwh": 623.5299637681159,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "c_residual_plugin",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 99.00164242150649,
+   "pretest_ai_vs_avg7_ci95": [
+    2.912102158744434,
+    196.6806476751363
+   ],
+   "v2_vs_v1_decision_g": 44.07017211914057,
+   "v2_vs_v1_decision_ci95": [
+    -66.44934959743352,
+    160.37115403548526
+   ],
+   "band_coverage_rolling": 0.7676630434782609,
+   "timer_g": 110.51699404509056,
+   "timer_ci95": [
+    -81.00372701230357,
+    318.28389718760474
+   ],
+   "model_vs_avg7_decision_g": 66.9984550144361,
+   "model_vs_avg7_decision_ci95": [
+    -68.86059050186817,
+    213.08478250918176
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 73.78221391097354,
+   "forecast_kg_per_year_ci95": [
+    26.719170327161635,
+    122.30472148530376
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-11",
+     "capture_model": -162.796071275245,
+     "co2_start_kg": 6.651780761718749,
+     "co2_model_kg": 7.762577783203126,
+     "co2_oracle_kg": 6.64495751953125
+    },
+    {
+     "issue_date": "2026-08-12",
+     "capture_model": -58.27232542525425,
+     "co2_start_kg": 6.978341162109374,
+     "co2_model_kg": 7.588561669921876,
+     "co2_oracle_kg": 6.967869287109376
+    },
+    {
+     "issue_date": "2026-10-19",
+     "capture_model": -35.67012338642489,
+     "co2_start_kg": 6.811533984374999,
+     "co2_model_kg": 8.79170654296875,
+     "co2_oracle_kg": 6.7560205078125
+    }
+   ]
+  },
+  {
+   "region": "PACE",
+   "name": "PacifiCorp East",
+   "mae_model": 58.27374752974539,
+   "mae_persistence": 92.84210039221722,
+   "mae_avg7": 72.926261197953,
+   "mae_linear": 59.576092699048665,
+   "gap_linear": 1.3023451693032668,
+   "gap_linear_ci95": [
+    -0.7169796247518444,
+    3.443695344912485
+   ],
+   "gap": 34.56835286247183,
+   "gap_ci95": [
+    27.53398331753866,
+    41.59886044211631
+   ],
+   "gap_avg7": 14.652513668207607,
+   "gap_avg7_ci95": [
+    9.67794910381013,
+    19.729043635004178
+   ],
+   "band_coverage": 0.7862318840579711,
+   "midnight_extra_g": 1003.6564158564026,
+   "midnight_extra_ci95": [
+    806.7243389759892,
+    1192.3194748853598
+   ],
+   "midnight_share_better": 0.8586956521739131,
+   "regret_g": 247.36908595872958,
+   "share_right_window": 0.6956521739130435,
+   "n_days": 92,
+   "avg_g_kwh": 594.965009057971,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "a_level",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 38.733502082104984,
+   "pretest_ai_vs_avg7_ci95": [
+    -31.1190221073942,
+    109.04566180822985
+   ],
+   "v2_vs_v1_decision_g": 0.0,
+   "v2_vs_v1_decision_ci95": [
+    0.0,
+    0.0
+   ],
+   "band_coverage_rolling": 0.7930253623188406,
+   "timer_g": -1019.3822355850893,
+   "timer_ci95": [
+    -1214.8405062003767,
+    -820.5563955887516
+   ],
+   "model_vs_avg7_decision_g": 22.46714530613116,
+   "model_vs_avg7_decision_ci95": [
+    -82.64541058084234,
+    137.35398794422954
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 366.334591787587,
+   "forecast_kg_per_year_ci95": [
+    294.4543837262361,
+    435.19660833315635
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-09-17",
+     "capture_model": -23.354449234333618,
+     "co2_start_kg": 8.31272431640625,
+     "co2_model_kg": 9.376127197265626,
+     "co2_oracle_kg": 8.267191113281251
+    },
+    {
+     "issue_date": "2026-10-23",
+     "capture_model": -8.16448502882318,
+     "co2_start_kg": 5.459159912109374,
+     "co2_model_kg": 6.379173193359375,
+     "co2_oracle_kg": 5.346475122070313
+    },
+    {
+     "issue_date": "2026-08-29",
+     "capture_model": -2.0057380374160747,
+     "co2_start_kg": 5.302582250976562,
+     "co2_model_kg": 5.38478994140625,
+     "co2_oracle_kg": 5.2615959960937495
+    }
+   ]
+  },
+  {
+   "region": "NEVP",
+   "name": "NV Energy",
+   "mae_model": 19.37818319225292,
+   "mae_persistence": 24.309244851667955,
+   "mae_avg7": 23.466445174154178,
+   "mae_linear": 22.557870035841177,
+   "gap_linear": 3.1847459433750487,
+   "gap_linear_ci95": [
+    1.687621658870901,
+    4.602129187358131
+   ],
+   "gap": 4.928979729572833,
+   "gap_ci95": [
+    2.7325235671904333,
+    7.184017270673611
+   ],
+   "gap_avg7": 4.086698373211493,
+   "gap_avg7_ci95": [
+    2.534765730155522,
+    5.560172143055524
+   ],
+   "band_coverage": 0.7758620689655172,
+   "midnight_extra_g": 414.561982310902,
+   "midnight_extra_ci95": [
+    361.4311409828878,
+    466.83817051974216
+   ],
+   "midnight_share_better": 0.9886363636363636,
+   "regret_g": 9.192557872425345,
+   "share_right_window": 0.9431818181818182,
+   "n_days": 92,
+   "avg_g_kwh": 367.4724384469697,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "c_residual_plugin",
+   "pretest_nights": 51,
+   "pretest_ai_vs_avg7_g": -0.8210592830880603,
+   "pretest_ai_vs_avg7_ci95": [
+    -15.066080429974651,
+    14.689602302102562
+   ],
+   "v2_vs_v1_decision_g": 1.4628437389026372,
+   "v2_vs_v1_decision_ci95": [
+    -4.014412037242593,
+    7.294425243030809
+   ],
+   "band_coverage_rolling": 0.7876588021778584,
+   "timer_g": -417.4230418812153,
+   "timer_ci95": [
+    -470.2277572423769,
+    -365.1051548559023
+   ],
+   "model_vs_avg7_decision_g": -2.78366088867191,
+   "model_vs_avg7_decision_ci95": [
+    -6.945233001709017,
+    -0.19215320933948496
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 151.31512354347925,
+   "forecast_kg_per_year_ci95": [
+    131.92236645875406,
+    170.3959322397059
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-22",
+     "capture_model": -6.2811450638017865,
+     "co2_start_kg": 5.329563720703125,
+     "co2_model_kg": 5.389844311523438,
+     "co2_oracle_kg": 5.319966650390626
+    },
+    {
+     "issue_date": "2026-10-28",
+     "capture_model": -0.5324861199164338,
+     "co2_start_kg": 5.333504882812499,
+     "co2_model_kg": 5.337565063476562,
+     "co2_oracle_kg": 5.325879931640626
+    },
+    {
+     "issue_date": "2026-10-17",
+     "capture_model": -0.06365736974029314,
+     "co2_start_kg": 5.325187060546874,
+     "co2_model_kg": 5.325473583984375,
+     "co2_oracle_kg": 5.320686035156251
+    }
+   ]
+  },
+  {
+   "region": "AZPS",
+   "name": "Arizona Public Service",
+   "mae_model": 44.585704179512334,
+   "mae_persistence": 53.543709367945574,
+   "mae_avg7": 47.22263558903096,
+   "mae_linear": 46.92795045313573,
+   "gap_linear": 2.3422462736233904,
+   "gap_linear_ci95": [
+    0.2185565369735189,
+    4.395059560413929
+   ],
+   "gap": 8.958005188433237,
+   "gap_ci95": [
+    5.582272698447231,
+    12.663462510476117
+   ],
+   "gap_avg7": 2.6369314095186223,
+   "gap_avg7_ci95": [
+    -0.021788349137511705,
+    5.362742526733519
+   ],
+   "band_coverage": 0.8872282608695652,
+   "midnight_extra_g": 364.52272736922555,
+   "midnight_extra_ci95": [
+    244.93518117490032,
+    490.55657978887126
+   ],
+   "midnight_share_better": 0.782608695652174,
+   "regret_g": 272.9281287151835,
+   "share_right_window": 0.5543478260869565,
+   "n_days": 92,
+   "avg_g_kwh": 479.9546603260869,
+   "beats_persistence": true,
+   "beats_avg7": false,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "c_residual_plugin",
+   "pretest_nights": 198,
+   "pretest_ai_vs_avg7_g": -17.08918715968279,
+   "pretest_ai_vs_avg7_ci95": [
+    -49.22347834731598,
+    18.07536886504197
+   ],
+   "v2_vs_v1_decision_g": -20.208954122792118,
+   "v2_vs_v1_decision_ci95": [
+    -89.44605283654262,
+    48.39166856848664
+   ],
+   "band_coverage_rolling": 0.8057065217391305,
+   "timer_g": -409.4357729704493,
+   "timer_ci95": [
+    -541.4539193990963,
+    -283.16586920033444
+   ],
+   "model_vs_avg7_decision_g": 6.9034989066746615,
+   "model_vs_avg7_decision_ci95": [
+    -62.60562982973839,
+    79.31058519446334
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 133.05079548976732,
+   "forecast_kg_per_year_ci95": [
+    89.40134112883861,
+    179.05315162293803
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-23",
+     "capture_model": -43.471824942788494,
+     "co2_start_kg": 7.513056738281251,
+     "co2_model_kg": 7.913778662109376,
+     "co2_oracle_kg": 7.50383876953125
+    },
+    {
+     "issue_date": "2026-09-14",
+     "capture_model": -36.36622618843113,
+     "co2_start_kg": 6.30524501953125,
+     "co2_model_kg": 6.49149052734375,
+     "co2_oracle_kg": 6.300123632812499
+    },
+    {
+     "issue_date": "2026-10-15",
+     "capture_model": -19.148438898228783,
+     "co2_start_kg": 6.181062158203124,
+     "co2_model_kg": 6.580709619140625,
+     "co2_oracle_kg": 6.160191137695313
+    }
+   ]
+  },
+  {
+   "region": "PNM",
+   "name": "Public Service Co. of New Mexico",
+   "mae_model": 75.77599863402284,
+   "mae_persistence": 96.8475134683692,
+   "mae_avg7": 78.45666947177232,
+   "mae_linear": 82.84753804138043,
+   "gap_linear": 7.071539407357581,
+   "gap_linear_ci95": [
+    3.2885572155053766,
+    10.796618154872828
+   ],
+   "gap": 21.07151483434635,
+   "gap_ci95": [
+    13.314031374036198,
+    28.905310597907455
+   ],
+   "gap_avg7": 2.6806708377494703,
+   "gap_avg7_ci95": [
+    -3.3959231835120143,
+    8.996550709331315
+   ],
+   "band_coverage": 0.7377717391304348,
+   "midnight_extra_g": 733.4166229248046,
+   "midnight_extra_ci95": [
+    513.1205537547238,
+    949.3085187994914
+   ],
+   "midnight_share_better": 0.7391304347826086,
+   "regret_g": 756.6185832148014,
+   "share_right_window": 0.32608695652173914,
+   "n_days": 92,
+   "avg_g_kwh": 368.2253577898551,
+   "beats_persistence": true,
+   "beats_avg7": false,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "b_residual",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 97.01490498668743,
+   "pretest_ai_vs_avg7_ci95": [
+    7.711897156193619,
+    189.23961106282354
+   ],
+   "v2_vs_v1_decision_g": 22.346762615701383,
+   "v2_vs_v1_decision_ci95": [
+    -143.9640202132516,
+    188.23603816820207
+   ],
+   "band_coverage_rolling": 0.7857789855072463,
+   "timer_g": -971.1760620117195,
+   "timer_ci95": [
+    -1218.1501974454143,
+    -729.915426794965
+   ],
+   "model_vs_avg7_decision_g": -203.42695829971976,
+   "model_vs_avg7_decision_ci95": [
+    -357.1988426573381,
+    -51.7885957270084
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 267.6970673675537,
+   "forecast_kg_per_year_ci95": [
+    187.28900212047418,
+    346.49760936181434
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-01",
+     "capture_model": -559.6887394332169,
+     "co2_start_kg": 3.0401181518554687,
+     "co2_model_kg": 3.8111522460937497,
+     "co2_oracle_kg": 3.038740539550781
+    },
+    {
+     "issue_date": "2026-10-28",
+     "capture_model": -5.061755687530891,
+     "co2_start_kg": 6.895678710937499,
+     "co2_model_kg": 7.370606835937499,
+     "co2_oracle_kg": 6.801851953125
+    },
+    {
+     "issue_date": "2026-09-09",
+     "capture_model": -3.309731811976497,
+     "co2_start_kg": 5.3041486816406245,
+     "co2_model_kg": 5.993471923828125,
+     "co2_oracle_kg": 5.095877050781249
+    }
+   ]
+  },
+  {
+   "region": "PSCO",
+   "name": "Public Service Co. of Colorado",
+   "mae_model": 74.53259294739279,
+   "mae_persistence": 107.83764702340831,
+   "mae_avg7": 85.86933443906639,
+   "mae_linear": 69.53437053451007,
+   "gap_linear": -4.99822241288272,
+   "gap_linear_ci95": [
+    -8.796418938717972,
+    -0.7366610999992599
+   ],
+   "gap": 33.30505407601552,
+   "gap_ci95": [
+    24.185124325949744,
+    42.55590290852666
+   ],
+   "gap_avg7": 11.336741491673592,
+   "gap_avg7_ci95": [
+    2.3238897110000436,
+    20.826639673436908
+   ],
+   "band_coverage": 0.7196557971014492,
+   "midnight_extra_g": 312.25876146399446,
+   "midnight_extra_ci95": [
+    161.83528365425443,
+    476.4752162833833
+   ],
+   "midnight_share_better": 0.5760869565217391,
+   "regret_g": 496.20898848823884,
+   "share_right_window": 0.17391304347826086,
+   "n_days": 92,
+   "avg_g_kwh": 441.50839221014496,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "a_level",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 252.14515072804573,
+   "pretest_ai_vs_avg7_ci95": [
+    148.45329066726393,
+    357.0500827184711
+   ],
+   "v2_vs_v1_decision_g": 0.0,
+   "v2_vs_v1_decision_ci95": [
+    0.0,
+    0.0
+   ],
+   "band_coverage_rolling": 0.7694746376811594,
+   "timer_g": -73.94867686396142,
+   "timer_ci95": [
+    -298.6567098202922,
+    142.97521278712986
+   ],
+   "model_vs_avg7_decision_g": 165.8272227411684,
+   "model_vs_avg7_decision_ci95": [
+    -3.5211938841447163,
+    346.50916448841923
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 113.97444793435797,
+   "forecast_kg_per_year_ci95": [
+    59.06987853380287,
+    173.9134539434349
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-08-04",
+     "capture_model": -121.89869796730049,
+     "co2_start_kg": 6.041041259765624,
+     "co2_model_kg": 7.189600195312501,
+     "co2_oracle_kg": 6.0316190185546885
+    },
+    {
+     "issue_date": "2026-08-09",
+     "capture_model": -56.02757222691365,
+     "co2_start_kg": 4.4658069580078115,
+     "co2_model_kg": 5.797837866210938,
+     "co2_oracle_kg": 4.442032397460937
+    },
+    {
+     "issue_date": "2026-10-15",
+     "capture_model": -30.44960772306929,
+     "co2_start_kg": 3.353952612304687,
+     "co2_model_kg": 4.1297061767578125,
+     "co2_oracle_kg": 3.3284759765625
+    }
+   ]
+  },
+  {
+   "region": "ERCO",
+   "name": "ERCOT (Texas)",
+   "mae_model": 26.008030718964562,
+   "mae_persistence": 43.80506145781365,
+   "mae_avg7": 40.861599336746565,
+   "mae_linear": 30.62212399949919,
+   "gap_linear": 4.614093280534627,
+   "gap_linear_ci95": [
+    3.0593009577042327,
+    6.2131178458501335
+   ],
+   "gap": 17.797030738849088,
+   "gap_ci95": [
+    13.557497655289902,
+    22.179071674083147
+   ],
+   "gap_avg7": 14.853568617782,
+   "gap_avg7_ci95": [
+    10.594984988373287,
+    19.37173039150984
+   ],
+   "band_coverage": 0.8034420289855072,
+   "midnight_extra_g": 135.88469755753226,
+   "midnight_extra_ci95": [
+    75.83639823581858,
+    202.5667681851594
+   ],
+   "midnight_share_better": 0.5652173913043478,
+   "regret_g": 119.57922403086776,
+   "share_right_window": 0.5,
+   "n_days": 92,
+   "avg_g_kwh": 330.2682653985507,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "c_residual_plugin",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 13.78905081119178,
+   "pretest_ai_vs_avg7_ci95": [
+    -28.52763182442142,
+    54.81199547821623
+   ],
+   "v2_vs_v1_decision_g": 28.569901308806077,
+   "v2_vs_v1_decision_ci95": [
+    -10.772345600957443,
+    69.90171958923347
+   ],
+   "band_coverage_rolling": 0.7907608695652174,
+   "timer_g": 2.401677803370567,
+   "timer_ci95": [
+    -106.05535290925467,
+    105.24409295455197
+   ],
+   "model_vs_avg7_decision_g": 59.07423745860231,
+   "model_vs_avg7_decision_ci95": [
+    10.806231079101627,
+    110.81677713477092
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 49.59791460849927,
+   "forecast_kg_per_year_ci95": [
+    27.68028535607378,
+    73.93687038758317
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-09-27",
+     "capture_model": -18.160541895578575,
+     "co2_start_kg": 5.028844775390624,
+     "co2_model_kg": 5.053783154296874,
+     "co2_oracle_kg": 5.027471557617187
+    },
+    {
+     "issue_date": "2026-10-13",
+     "capture_model": -4.506119236093742,
+     "co2_start_kg": 3.952537207031249,
+     "co2_model_kg": 4.2426779296875,
+     "co2_oracle_kg": 3.8881490478515626
+    },
+    {
+     "issue_date": "2026-10-29",
+     "capture_model": -3.1453952069212727,
+     "co2_start_kg": 4.595514916992187,
+     "co2_model_kg": 4.643233081054687,
+     "co2_oracle_kg": 4.580344116210937
+    }
+   ]
+  },
+  {
+   "region": "SWPP",
+   "name": "Southwest Power Pool",
+   "mae_model": 50.19403351499216,
+   "mae_persistence": 100.49322305209395,
+   "mae_avg7": 82.47724109061264,
+   "mae_linear": 55.88863097260143,
+   "gap_linear": 5.694597457609285,
+   "gap_linear_ci95": [
+    1.1187416272266137,
+    10.512051277120602
+   ],
+   "gap": 50.2991895371018,
+   "gap_ci95": [
+    39.846444348599256,
+    61.191075246028646
+   ],
+   "gap_avg7": 32.28320757562048,
+   "gap_avg7_ci95": [
+    24.13349182176834,
+    41.254086627349025
+   ],
+   "band_coverage": 0.7019927536231884,
+   "midnight_extra_g": 14.158803923233588,
+   "midnight_extra_ci95": [
+    -55.23779847186556,
+    87.27540696517255
+   ],
+   "midnight_share_better": 0.4673913043478261,
+   "regret_g": 222.82855224609378,
+   "share_right_window": 0.29347826086956524,
+   "n_days": 92,
+   "avg_g_kwh": 411.96596467391305,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": false,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "c_residual_plugin",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 122.35163873636502,
+   "pretest_ai_vs_avg7_ci95": [
+    54.000996987684765,
+    191.84088675876833
+   ],
+   "v2_vs_v1_decision_g": 33.184329887058404,
+   "v2_vs_v1_decision_ci95": [
+    -13.323236409062897,
+    89.27986942788829
+   ],
+   "band_coverage_rolling": 0.7604166666666666,
+   "timer_g": 1060.6830370032264,
+   "timer_ci95": [
+    869.8996461818524,
+    1243.2522386069909
+   ],
+   "model_vs_avg7_decision_g": 43.010628741720396,
+   "model_vs_avg7_decision_ci95": [
+    -24.58614493660317,
+    109.4243853129511
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 5.16796343198026,
+   "forecast_kg_per_year_ci95": [
+    -20.16179644223093,
+    31.85552354228798
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-09-15",
+     "capture_model": -15.311581249198724,
+     "co2_start_kg": 5.278978784179687,
+     "co2_model_kg": 5.7425888671875,
+     "co2_oracle_kg": 5.248700390624999
+    },
+    {
+     "issue_date": "2026-10-13",
+     "capture_model": -1.581088774239467,
+     "co2_start_kg": 5.007247778320312,
+     "co2_model_kg": 5.293654907226562,
+     "co2_oracle_kg": 4.826102270507812
+    },
+    {
+     "issue_date": "2026-10-31",
+     "capture_model": -0.5568730052276779,
+     "co2_start_kg": 6.312210937499999,
+     "co2_model_kg": 6.581686230468751,
+     "co2_oracle_kg": 5.828302954101563
+    }
+   ]
+  },
+  {
+   "region": "MISO",
+   "name": "Midcontinent ISO",
+   "mae_model": 29.125305399665677,
+   "mae_persistence": 47.09962510371554,
+   "mae_avg7": 36.69631278983802,
+   "mae_linear": 29.57873813118885,
+   "gap_linear": 0.4534327315231667,
+   "gap_linear_ci95": [
+    -1.896422786991274,
+    2.6611854355596667
+   ],
+   "gap": 17.974319704049854,
+   "gap_ci95": [
+    12.680434229907968,
+    23.23891399699529
+   ],
+   "gap_avg7": 7.571007390172333,
+   "gap_avg7_ci95": [
+    5.466318106621039,
+    9.596032983257194
+   ],
+   "band_coverage": 0.7726449275362319,
+   "midnight_extra_g": 139.4218155570653,
+   "midnight_extra_ci95": [
+    95.48052841186525,
+    187.67822475267508
+   ],
+   "midnight_share_better": 0.75,
+   "regret_g": 113.1658176587976,
+   "share_right_window": 0.5108695652173914,
+   "n_days": 92,
+   "avg_g_kwh": 456.0973052536232,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "c_residual_plugin",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 94.91811200987625,
+   "pretest_ai_vs_avg7_ci95": [
+    54.111746063232445,
+    138.41270220198734
+   ],
+   "v2_vs_v1_decision_g": 39.17353223717727,
+   "v2_vs_v1_decision_ci95": [
+    -2.504261527683507,
+    87.46328302798054
+   ],
+   "band_coverage_rolling": 0.7866847826086957,
+   "timer_g": 217.4270069951587,
+   "timer_ci95": [
+    140.69805394711602,
+    297.06862138167577
+   ],
+   "model_vs_avg7_decision_g": -9.243698252802345,
+   "model_vs_avg7_decision_ci95": [
+    -30.96909267923108,
+    14.38955104662006
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 50.88896267832883,
+   "forecast_kg_per_year_ci95": [
+    34.85039287033082,
+    68.5025520347264
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-09-20",
+     "capture_model": -454.6837831476402,
+     "co2_start_kg": 5.241993969726562,
+     "co2_model_kg": 6.090929443359375,
+     "co2_oracle_kg": 5.240126879882812
+    },
+    {
+     "issue_date": "2026-09-18",
+     "capture_model": -29.88902359414885,
+     "co2_start_kg": 5.665391894531249,
+     "co2_model_kg": 5.9001331054687505,
+     "co2_oracle_kg": 5.657538134765625
+    },
+    {
+     "issue_date": "2026-09-12",
+     "capture_model": -9.597567195636751,
+     "co2_start_kg": 5.961718432617187,
+     "co2_model_kg": 6.034763745117188,
+     "co2_oracle_kg": 5.954107617187501
+    }
+   ]
+  },
+  {
+   "region": "PJM",
+   "name": "PJM Interconnection",
+   "mae_model": 13.306783350496678,
+   "mae_persistence": 22.695740437162094,
+   "mae_avg7": 23.427287962619314,
+   "mae_linear": 15.816183944589884,
+   "gap_linear": 2.509400594093205,
+   "gap_linear_ci95": [
+    1.1552546418092884,
+    3.891792548777509
+   ],
+   "gap": 9.388957086665418,
+   "gap_ci95": [
+    7.0878900763211234,
+    11.871409032934496
+   ],
+   "gap_avg7": 10.120504612122636,
+   "gap_avg7_ci95": [
+    7.538389194418185,
+    12.754101089224164
+   ],
+   "band_coverage": 0.7640398550724637,
+   "midnight_extra_g": 162.8374838124151,
+   "midnight_extra_ci95": [
+    142.0506103183912,
+    185.78626882801893
+   ],
+   "midnight_share_better": 0.9347826086956522,
+   "regret_g": 31.753884489639972,
+   "share_right_window": 0.75,
+   "n_days": 92,
+   "avg_g_kwh": 369.49867300724634,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "a_level",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 31.758820271042193,
+   "pretest_ai_vs_avg7_ci95": [
+    13.484726956925341,
+    51.241027351235466
+   ],
+   "v2_vs_v1_decision_g": 0.0,
+   "v2_vs_v1_decision_ci95": [
+    0.0,
+    0.0
+   ],
+   "band_coverage_rolling": 0.7880434782608695,
+   "timer_g": 129.26134882387834,
+   "timer_ci95": [
+    93.06931596838824,
+    161.76107737665512
+   ],
+   "model_vs_avg7_decision_g": -8.151422384510848,
+   "model_vs_avg7_decision_ci95": [
+    -16.367061946703082,
+    1.2826841006071685
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 59.43568159153151,
+   "forecast_kg_per_year_ci95": [
+    51.84847276621279,
+    67.81198812222692
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-08-02",
+     "capture_model": -7.15473494009348e-15,
+     "co2_start_kg": 4.480040112304687,
+     "co2_model_kg": 4.480040112304688,
+     "co2_oracle_kg": 4.355901562500001
+    },
+    {
+     "issue_date": "2026-10-25",
+     "capture_model": 0.009600393299793857,
+     "co2_start_kg": 4.330045605468749,
+     "co2_model_kg": 4.328609619140625,
+     "co2_oracle_kg": 4.180469824218751
+    },
+    {
+     "issue_date": "2026-10-08",
+     "capture_model": 0.5124141199466526,
+     "co2_start_kg": 4.74767724609375,
+     "co2_model_kg": 4.543998413085937,
+     "co2_oracle_kg": 4.3501885253906245
+    }
+   ]
+  },
+  {
+   "region": "LGEE",
+   "name": "LG&E and KU (Kentucky)",
+   "mae_model": 27.310934610923816,
+   "mae_persistence": 32.089007133396194,
+   "mae_avg7": 36.780130297196784,
+   "mae_linear": 28.58788250742639,
+   "gap_linear": 1.1403282217614423,
+   "gap_linear_ci95": [
+    -0.6060264635183222,
+    2.7445949572498622
+   ],
+   "gap": 4.592958339235584,
+   "gap_ci95": [
+    1.7846774133551833,
+    7.4992624039969975
+   ],
+   "gap_avg7": 9.326309417921033,
+   "gap_avg7_ci95": [
+    5.146590172651026,
+    13.439997838327956
+   ],
+   "band_coverage": 0.8510344827586207,
+   "midnight_extra_g": 408.2414281384694,
+   "midnight_extra_ci95": [
+    313.9134529482083,
+    502.3529011483022
+   ],
+   "midnight_share_better": 0.8735632183908046,
+   "regret_g": 89.5590146821121,
+   "share_right_window": 0.7241379310344828,
+   "n_days": 92,
+   "avg_g_kwh": 907.6988601532566,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "c_residual_plugin",
+   "pretest_nights": 207,
+   "pretest_ai_vs_avg7_g": 12.711783146512659,
+   "pretest_ai_vs_avg7_ci95": [
+    -10.980364547950805,
+    38.524102500141545
+   ],
+   "v2_vs_v1_decision_g": 20.90108263739222,
+   "v2_vs_v1_decision_ci95": [
+    -4.050559208310855,
+    48.656366008890075
+   ],
+   "band_coverage_rolling": 0.7949425287356322,
+   "timer_g": -411.04792059536794,
+   "timer_ci95": [
+    -511.7481558964185,
+    -311.9779698444252
+   ],
+   "model_vs_avg7_decision_g": 3.8444133890085537,
+   "model_vs_avg7_decision_ci95": [
+    -27.90849731445299,
+    37.58137038658369
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 149.00812127054132,
+   "forecast_kg_per_year_ci95": [
+    114.57841032609603,
+    183.3588089191303
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-07",
+     "capture_model": -380.2419653182822,
+     "co2_start_kg": 10.470662109374999,
+     "co2_model_kg": 10.952462841796875,
+     "co2_oracle_kg": 10.46939501953125
+    },
+    {
+     "issue_date": "2026-10-15",
+     "capture_model": -30.24493011229844,
+     "co2_start_kg": 9.743910205078125,
+     "co2_model_kg": 9.85358056640625,
+     "co2_oracle_kg": 9.740284130859374
+    },
+    {
+     "issue_date": "2026-10-02",
+     "capture_model": -13.821309074299633,
+     "co2_start_kg": 10.880115820312497,
+     "co2_model_kg": 11.0307849609375,
+     "co2_oracle_kg": 10.869214599609375
+    }
+   ]
+  },
+  {
+   "region": "TVA",
+   "name": "Tennessee Valley Authority",
+   "mae_model": 13.851614315742916,
+   "mae_persistence": 14.446826920993086,
+   "mae_avg7": 17.159802758669013,
+   "mae_linear": 15.602465033552578,
+   "gap_linear": 1.7508507178096624,
+   "gap_linear_ci95": [
+    0.7134994802754445,
+    2.8302888072385843
+   ],
+   "gap": 0.595212605250171,
+   "gap_ci95": [
+    -0.6675188827469919,
+    1.8844149319834895
+   ],
+   "gap_avg7": 3.3081884429260984,
+   "gap_avg7_ci95": [
+    1.0658628132457058,
+    5.708534799781606
+   ],
+   "band_coverage": 0.7839673913043478,
+   "midnight_extra_g": 190.34964135211442,
+   "midnight_extra_ci95": [
+    145.68350974373183,
+    239.13255610258665
+   ],
+   "midnight_share_better": 0.8369565217391305,
+   "regret_g": 85.49898734714678,
+   "share_right_window": 0.5434782608695652,
+   "n_days": 92,
+   "avg_g_kwh": 329.2289266304348,
+   "beats_persistence": false,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "a_level",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 7.981918047059269,
+   "pretest_ai_vs_avg7_ci95": [
+    -15.278799444234627,
+    30.21669392999615
+   ],
+   "v2_vs_v1_decision_g": 0.0,
+   "v2_vs_v1_decision_ci95": [
+    0.0,
+    0.0
+   ],
+   "band_coverage_rolling": 0.7835144927536232,
+   "timer_g": -214.04532603388319,
+   "timer_ci95": [
+    -265.22562108247234,
+    -166.54061676357173
+   ],
+   "model_vs_avg7_decision_g": -21.643119745669203,
+   "model_vs_avg7_decision_ci95": [
+    -50.02727942425276,
+    4.435136390354252
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 69.47761909352177,
+   "forecast_kg_per_year_ci95": [
+    53.17448105646212,
+    87.28338297744412
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-31",
+     "capture_model": -68.33048200951598,
+     "co2_start_kg": 3.1011789550781246,
+     "co2_model_kg": 3.2117572265625,
+     "co2_oracle_kg": 3.0995606689453123
+    },
+    {
+     "issue_date": "2026-10-03",
+     "capture_model": -60.29127501559331,
+     "co2_start_kg": 3.8327753906249997,
+     "co2_model_kg": 4.222232592773438,
+     "co2_oracle_kg": 3.8263157958984375
+    },
+    {
+     "issue_date": "2026-09-26",
+     "capture_model": -33.80185910709629,
+     "co2_start_kg": 3.704184228515625,
+     "co2_model_kg": 3.870376977539063,
+     "co2_oracle_kg": 3.699267553710938
+    }
+   ]
+  },
+  {
+   "region": "SOCO",
+   "name": "Southern Company",
+   "mae_model": 16.748527901855258,
+   "mae_persistence": 20.280198885046918,
+   "mae_avg7": 20.92857606070382,
+   "mae_linear": 18.64348451627689,
+   "gap_linear": 1.8949566144216277,
+   "gap_linear_ci95": [
+    0.9040705342714563,
+    2.8404405272474835
+   ],
+   "gap": 3.5316709831916584,
+   "gap_ci95": [
+    1.7976906591285815,
+    5.225518656393575
+   ],
+   "gap_avg7": 4.180048158848564,
+   "gap_avg7_ci95": [
+    2.161423726477405,
+    6.32724495312851
+   ],
+   "band_coverage": 0.7368659420289855,
+   "midnight_extra_g": 215.67203661047893,
+   "midnight_extra_ci95": [
+    186.580617828369,
+    245.94358202063518
+   ],
+   "midnight_share_better": 0.9347826086956522,
+   "regret_g": 33.193680207625654,
+   "share_right_window": 0.7934782608695652,
+   "n_days": 92,
+   "avg_g_kwh": 425.1340579710145,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "a_level",
+   "pretest_nights": 210,
+   "pretest_ai_vs_avg7_g": 24.515268554687534,
+   "pretest_ai_vs_avg7_ci95": [
+    9.721068246024037,
+    40.68078661237449
+   ],
+   "v2_vs_v1_decision_g": 0.0,
+   "v2_vs_v1_decision_ci95": [
+    0.0,
+    0.0
+   ],
+   "band_coverage_rolling": 0.78125,
+   "timer_g": 124.94940450917032,
+   "timer_ci95": [
+    81.46053479401881,
+    166.88484914364938
+   ],
+   "model_vs_avg7_decision_g": -11.668101435122312,
+   "model_vs_avg7_decision_ci95": [
+    -19.508493068529226,
+    -3.9948278941278934
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 78.72029336282482,
+   "forecast_kg_per_year_ci95": [
+    68.10192550735468,
+    89.76940743753184
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-20",
+     "capture_model": -14.571587411576644,
+     "co2_start_kg": 5.34313564453125,
+     "co2_model_kg": 5.409366284179688,
+     "co2_oracle_kg": 5.338590454101563
+    },
+    {
+     "issue_date": "2026-09-21",
+     "capture_model": -1.454746466668838,
+     "co2_start_kg": 5.1428821289062485,
+     "co2_model_kg": 5.1785408203125,
+     "co2_oracle_kg": 5.118370166015626
+    },
+    {
+     "issue_date": "2026-09-17",
+     "capture_model": -5.0809156694253374e-15,
+     "co2_start_kg": 5.536474145507812,
+     "co2_model_kg": 5.536474145507813,
+     "co2_oracle_kg": 5.3616673828125005
+    }
+   ]
+  },
+  {
+   "region": "FPL",
+   "name": "Florida Power & Light",
+   "mae_model": 9.438105494801396,
+   "mae_persistence": 11.479557894278264,
+   "mae_avg7": 12.348049373113342,
+   "mae_linear": 10.407872634836442,
+   "gap_linear": 0.9697671400350458,
+   "gap_linear_ci95": [
+    0.3244601934701112,
+    1.6221229149890455
+   ],
+   "gap": 2.0414523994768676,
+   "gap_ci95": [
+    1.1902239365236258,
+    2.949965599194925
+   ],
+   "gap_avg7": 2.9099438783119482,
+   "gap_avg7_ci95": [
+    1.6939018124540977,
+    4.247938195935164
+   ],
+   "band_coverage": 0.7522644927536232,
+   "midnight_extra_g": 152.54066002887225,
+   "midnight_extra_ci95": [
+    144.64031138544482,
+    160.67617082678748
+   ],
+   "midnight_share_better": 1.0,
+   "regret_g": 4.465771219004774,
+   "share_right_window": 0.9891304347826086,
+   "n_days": 92,
+   "avg_g_kwh": 310.9069655797101,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "a_level",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 3.40215074071345,
+   "pretest_ai_vs_avg7_ci95": [
+    -0.017895925269944536,
+    7.235805384797857
+   ],
+   "v2_vs_v1_decision_g": 0.0,
+   "v2_vs_v1_decision_ci95": [
+    0.0,
+    0.0
+   ],
+   "band_coverage_rolling": 0.78125,
+   "timer_g": 163.1722467837119,
+   "timer_ci95": [
+    136.08082721875994,
+    189.6589242155647
+   ],
+   "model_vs_avg7_decision_g": 2.442615807574684,
+   "model_vs_avg7_decision_ci95": [
+    0.6806409421173903,
+    4.283948045813483
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 55.67734091053837,
+   "forecast_kg_per_year_ci95": [
+    52.79371365568736,
+    58.64680235177743
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-08-15",
+     "capture_model": 0.7367301045895619,
+     "co2_start_kg": 4.124516601562499,
+     "co2_model_kg": 4.027983032226563,
+     "co2_oracle_kg": 3.9934868408203124
+    },
+    {
+     "issue_date": "2026-08-10",
+     "capture_model": 0.8732642216220963,
+     "co2_start_kg": 4.099722436523437,
+     "co2_model_kg": 4.077696606445312,
+     "co2_oracle_kg": 4.074500024414062
+    },
+    {
+     "issue_date": "2026-08-14",
+     "capture_model": 0.8768946973423056,
+     "co2_start_kg": 4.404807275390625,
+     "co2_model_kg": 4.1525244140625,
+     "co2_oracle_kg": 4.117106982421875
+    }
+   ]
+  },
+  {
+   "region": "DUK",
+   "name": "Duke Energy Carolinas",
+   "mae_model": 23.276370628839047,
+   "mae_persistence": 25.241037272024847,
+   "mae_avg7": 27.725586480975892,
+   "mae_linear": 26.808472024667356,
+   "gap_linear": 3.5321013958283074,
+   "gap_linear_ci95": [
+    0.8282942176666751,
+    6.311369626377764
+   ],
+   "gap": 1.964666643185795,
+   "gap_ci95": [
+    -0.9525094360281008,
+    4.705315609402618
+   ],
+   "gap_avg7": 4.449215852136841,
+   "gap_avg7_ci95": [
+    1.1235472571487568,
+    7.7206899586190385
+   ],
+   "band_coverage": 0.7853260869565217,
+   "midnight_extra_g": 117.52651858122452,
+   "midnight_extra_ci95": [
+    85.55718201678731,
+    150.8619483151643
+   ],
+   "midnight_share_better": 0.8152173913043478,
+   "regret_g": 44.12625135338824,
+   "share_right_window": 0.6521739130434783,
+   "n_days": 92,
+   "avg_g_kwh": 309.48270833333333,
+   "beats_persistence": false,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "c_residual_plugin",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 19.050300051131362,
+   "pretest_ai_vs_avg7_ci95": [
+    3.6899069357818775,
+    35.25319656803924
+   ],
+   "v2_vs_v1_decision_g": 0.8009540723717449,
+   "v2_vs_v1_decision_ci95": [
+    -22.1078483316172,
+    17.195198339379324
+   ],
+   "band_coverage_rolling": 0.7649456521739131,
+   "timer_g": 429.9974738079561,
+   "timer_ci95": [
+    375.96507776343253,
+    480.96939197706075
+   ],
+   "model_vs_avg7_decision_g": -9.044015370244557,
+   "model_vs_avg7_decision_ci95": [
+    -31.631648324054222,
+    7.1123038349979835
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 42.89717928214695,
+   "forecast_kg_per_year_ci95": [
+    31.228371436127368,
+    55.06461113503497
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-09-04",
+     "capture_model": -2.5082632802719975,
+     "co2_start_kg": 4.463416186523436,
+     "co2_model_kg": 4.576400097656251,
+     "co2_oracle_kg": 4.418371508789063
+    },
+    {
+     "issue_date": "2026-08-18",
+     "capture_model": -0.2398213164508732,
+     "co2_start_kg": 4.5288056396484375,
+     "co2_model_kg": 4.53856904296875,
+     "co2_oracle_kg": 4.488094482421875
+    },
+    {
+     "issue_date": "2026-10-31",
+     "capture_model": -0.1293464087180404,
+     "co2_start_kg": 2.8800539428710934,
+     "co2_model_kg": 2.896734741210938,
+     "co2_oracle_kg": 2.7510917358398443
+    }
+   ]
+  },
+  {
+   "region": "NYIS",
+   "name": "New York ISO",
+   "mae_model": 12.020791956027205,
+   "mae_persistence": 15.896137285923611,
+   "mae_avg7": 16.86683594366038,
+   "mae_linear": 12.613899264718986,
+   "gap_linear": 0.5931073086917822,
+   "gap_linear_ci95": [
+    -0.46741843132883587,
+    1.5935402209631147
+   ],
+   "gap": 3.8753453298964065,
+   "gap_ci95": [
+    2.2086065144850084,
+    5.65615420895579
+   ],
+   "gap_avg7": 4.846043987633175,
+   "gap_avg7_ci95": [
+    3.15587681560204,
+    6.547431673702485
+   ],
+   "band_coverage": 0.8378623188405797,
+   "midnight_extra_g": 79.37930443805193,
+   "midnight_extra_ci95": [
+    60.74817650836439,
+    98.57276518448529
+   ],
+   "midnight_share_better": 0.8478260869565217,
+   "regret_g": 45.557449473505415,
+   "share_right_window": 0.5978260869565217,
+   "n_days": 92,
+   "avg_g_kwh": 245.31836503623185,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "b_residual",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": 10.008144162735853,
+   "pretest_ai_vs_avg7_ci95": [
+    -8.217316390703292,
+    27.245119231601908
+   ],
+   "v2_vs_v1_decision_g": -6.691231901749265,
+   "v2_vs_v1_decision_ci95": [
+    -14.750079893029245,
+    1.0205614769977518
+   ],
+   "band_coverage_rolling": 0.7844202898550725,
+   "timer_g": 117.44540285856793,
+   "timer_ci95": [
+    84.3909980243182,
+    153.09440809498633
+   ],
+   "model_vs_avg7_decision_g": -17.793722136124252,
+   "model_vs_avg7_decision_ci95": [
+    -31.64607334302809,
+    -4.507692778214124
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 28.973446119888955,
+   "forecast_kg_per_year_ci95": [
+    22.173084425553004,
+    35.979059292337126
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-08-05",
+     "capture_model": -287.3742690077034,
+     "co2_start_kg": 3.3077203124999994,
+     "co2_model_kg": 3.3473114501953125,
+     "co2_oracle_kg": 3.307582543945313
+    },
+    {
+     "issue_date": "2026-09-20",
+     "capture_model": -7.216244180716654,
+     "co2_start_kg": 2.8743373168945308,
+     "co2_model_kg": 3.0738106201171878,
+     "co2_oracle_kg": 2.846695056152344
+    },
+    {
+     "issue_date": "2026-09-03",
+     "capture_model": -2.893841441609584,
+     "co2_start_kg": 3.2024941406249994,
+     "co2_model_kg": 3.4069751953125005,
+     "co2_oracle_kg": 3.131833374023438
+    }
+   ]
+  },
+  {
+   "region": "ISNE",
+   "name": "ISO New England",
+   "mae_model": 20.766803274508796,
+   "mae_persistence": 27.289980334871796,
+   "mae_avg7": 24.981720971522883,
+   "mae_linear": 22.125935339336966,
+   "gap_linear": 1.3537712760782912,
+   "gap_linear_ci95": [
+    0.12833247986626356,
+    2.6726442916536577
+   ],
+   "gap": 6.504926733536898,
+   "gap_ci95": [
+    3.7907109214063173,
+    9.487239949233087
+   ],
+   "gap_avg7": 4.240368270581498,
+   "gap_avg7_ci95": [
+    1.3521594580942207,
+    7.492245684876158
+   ],
+   "band_coverage": 0.684377838328792,
+   "midnight_extra_g": 90.6933492487127,
+   "midnight_extra_ci95": [
+    68.9944450586493,
+    112.96532822695636
+   ],
+   "midnight_share_better": 0.8522727272727273,
+   "regret_g": 47.127194907448505,
+   "share_right_window": 0.6590909090909091,
+   "n_days": 92,
+   "avg_g_kwh": 267.49785037878786,
+   "beats_persistence": true,
+   "beats_avg7": true,
+   "beats_midnight_rule": true,
+   "follows": "model",
+   "follows_label": "our AI forecast",
+   "ai_variant": "a_level",
+   "pretest_nights": 212,
+   "pretest_ai_vs_avg7_g": -6.307949454829359,
+   "pretest_ai_vs_avg7_ci95": [
+    -22.436224052141277,
+    8.68469065540241
+   ],
+   "v2_vs_v1_decision_g": 0.0,
+   "v2_vs_v1_decision_ci95": [
+    0.0,
+    0.0
+   ],
+   "band_coverage_rolling": 0.7506811989100818,
+   "timer_g": 368.91914645108267,
+   "timer_ci95": [
+    329.80086915102834,
+    405.6427895528616
+   ],
+   "model_vs_avg7_decision_g": -10.811105762828495,
+   "model_vs_avg7_decision_ci95": [
+    -23.78122516978873,
+    2.202478190335299
+   ],
+   "issue_dates": [
+    "2026-08-01",
+    "2026-10-31"
+   ],
+   "forecast_kg_per_year": 33.10307247578014,
+   "forecast_kg_per_year_ci95": [
+    25.182972446406996,
+    41.23234480283907
+   ],
+   "worst_days": [
+    {
+     "issue_date": "2026-10-23",
+     "capture_model": -3.8640751140760257,
+     "co2_start_kg": 3.5273414062499997,
+     "co2_model_kg": 3.5305666259765625,
+     "co2_oracle_kg": 3.52650673828125
+    },
+    {
+     "issue_date": "2026-08-24",
+     "capture_model": -0.4555305976824395,
+     "co2_start_kg": 3.6092981689453123,
+     "co2_model_kg": 3.64913525390625,
+     "co2_oracle_kg": 3.5218461181640626
+    },
+    {
+     "issue_date": "2026-08-02",
+     "capture_model": 0.0,
+     "co2_start_kg": 3.6333853271484373,
+     "co2_model_kg": 3.6333853271484373,
+     "co2_oracle_kg": 3.4527280517578123
+    }
+   ]
+  }
+ ],
+ "n_regions": 20,
+ "n_beating": 18,
+ "n_beating_avg7": 18,
+ "n_beating_midnight": 19
+}

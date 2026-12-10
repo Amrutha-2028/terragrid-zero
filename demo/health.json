@@ -1,0 +1,6 @@
+{
+ "ok": true,
+ "model_version": "azps_v2",
+ "forecast_issued_at": "2026-11-11T18:00:00-07:00",
+ "data_source": "eia"
+}

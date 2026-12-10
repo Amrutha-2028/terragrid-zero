@@ -1,0 +1,149 @@
+[
+ {
+  "id": "pge_ev2a",
+  "name": "PG&E EV2-A (home EV charging)",
+  "source": "https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_SCHEDS_EV2%20(Sch).pdf",
+  "summer_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "seasons": {
+   "summer": [
+    {
+     "start": "00:00",
+     "end": "15:00",
+     "price": 0.22558,
+     "label": "Off-peak"
+    },
+    {
+     "start": "15:00",
+     "end": "16:00",
+     "price": 0.4276,
+     "label": "Partial-peak"
+    },
+    {
+     "start": "16:00",
+     "end": "21:00",
+     "price": 0.53809,
+     "label": "Peak"
+    },
+    {
+     "start": "21:00",
+     "end": "24:00",
+     "price": 0.4276,
+     "label": "Partial-peak"
+    }
+   ],
+   "winter": [
+    {
+     "start": "00:00",
+     "end": "15:00",
+     "price": 0.22558,
+     "label": "Off-peak"
+    },
+    {
+     "start": "15:00",
+     "end": "16:00",
+     "price": 0.39428,
+     "label": "Partial-peak"
+    },
+    {
+     "start": "16:00",
+     "end": "21:00",
+     "price": 0.41099,
+     "label": "Peak"
+    },
+    {
+     "start": "21:00",
+     "end": "24:00",
+     "price": 0.39428,
+     "label": "Partial-peak"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pge_etouc",
+  "name": "PG&E E-TOU-C (peak 4-9 PM)",
+  "source": "https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_SCHEDS_E-TOU-C.pdf",
+  "summer_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "seasons": {
+   "summer": [
+    {
+     "start": "00:00",
+     "end": "16:00",
+     "price": 0.3994,
+     "label": "Off-peak"
+    },
+    {
+     "start": "16:00",
+     "end": "21:00",
+     "price": 0.5224,
+     "label": "Peak"
+    },
+    {
+     "start": "21:00",
+     "end": "24:00",
+     "price": 0.3994,
+     "label": "Off-peak"
+    }
+   ],
+   "winter": [
+    {
+     "start": "00:00",
+     "end": "16:00",
+     "price": 0.36757,
+     "label": "Off-peak"
+    },
+    {
+     "start": "16:00",
+     "end": "21:00",
+     "price": 0.39757,
+     "label": "Peak"
+    },
+    {
+     "start": "21:00",
+     "end": "24:00",
+     "price": 0.36757,
+     "label": "Off-peak"
+    }
+   ]
+  }
+ },
+ {
+  "id": "flat_030",
+  "name": "Example flat rate ($0.30/kWh)",
+  "source": "Illustrative example, not a utility's price: enter your own",
+  "summer_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "seasons": {
+   "summer": [
+    {
+     "start": "00:00",
+     "end": "24:00",
+     "price": 0.3,
+     "label": "Flat"
+    }
+   ],
+   "winter": [
+    {
+     "start": "00:00",
+     "end": "24:00",
+     "price": 0.3,
+     "label": "Flat"
+    }
+   ]
+  }
+ }
+]

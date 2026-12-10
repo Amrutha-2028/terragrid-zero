@@ -1,0 +1,439 @@
+{
+ "regions": [
+  {
+   "code": "CISO",
+   "name": "California ISO",
+   "tz": "America/Los_Angeles",
+   "active": true,
+   "states": [
+    "California"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-08:00"
+  },
+  {
+   "code": "BPAT",
+   "name": "Bonneville Power (Northwest)",
+   "tz": "America/Los_Angeles",
+   "active": true,
+   "states": [
+    "Oregon",
+    "Washington"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-08:00"
+  },
+  {
+   "code": "IPCO",
+   "name": "Idaho Power",
+   "tz": "America/Boise",
+   "active": true,
+   "states": [
+    "Idaho"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-07:00"
+  },
+  {
+   "code": "NWMT",
+   "name": "NorthWestern Energy (Montana)",
+   "tz": "America/Denver",
+   "active": true,
+   "states": [
+    "Montana"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-07:00"
+  },
+  {
+   "code": "PACE",
+   "name": "PacifiCorp East",
+   "tz": "America/Denver",
+   "active": true,
+   "states": [
+    "Utah",
+    "Wyoming"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-07:00"
+  },
+  {
+   "code": "NEVP",
+   "name": "NV Energy",
+   "tz": "America/Los_Angeles",
+   "active": true,
+   "states": [
+    "Nevada"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-08:00"
+  },
+  {
+   "code": "AZPS",
+   "name": "Arizona Public Service",
+   "tz": "America/Phoenix",
+   "active": true,
+   "states": [
+    "Arizona"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-07:00"
+  },
+  {
+   "code": "PNM",
+   "name": "Public Service Co. of New Mexico",
+   "tz": "America/Denver",
+   "active": true,
+   "states": [
+    "New Mexico"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-07:00"
+  },
+  {
+   "code": "PSCO",
+   "name": "Public Service Co. of Colorado",
+   "tz": "America/Denver",
+   "active": true,
+   "states": [
+    "Colorado"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-07:00"
+  },
+  {
+   "code": "ERCO",
+   "name": "ERCOT (Texas)",
+   "tz": "America/Chicago",
+   "active": true,
+   "states": [
+    "Texas"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-06:00"
+  },
+  {
+   "code": "SWPP",
+   "name": "Southwest Power Pool",
+   "tz": "America/Chicago",
+   "active": true,
+   "states": [
+    "Kansas",
+    "Nebraska",
+    "Oklahoma",
+    "South Dakota"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-06:00"
+  },
+  {
+   "code": "MISO",
+   "name": "Midcontinent ISO",
+   "tz": "America/Chicago",
+   "active": true,
+   "states": [
+    "Arkansas",
+    "Indiana",
+    "Iowa",
+    "Louisiana",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "North Dakota",
+    "Wisconsin"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-06:00"
+  },
+  {
+   "code": "PJM",
+   "name": "PJM Interconnection",
+   "tz": "America/New_York",
+   "active": true,
+   "states": [
+    "Delaware",
+    "District of Columbia",
+    "Illinois",
+    "Maryland",
+    "New Jersey",
+    "Ohio",
+    "Pennsylvania",
+    "Virginia",
+    "West Virginia"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-05:00"
+  },
+  {
+   "code": "LGEE",
+   "name": "LG&E and KU (Kentucky)",
+   "tz": "America/New_York",
+   "active": true,
+   "states": [
+    "Kentucky"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-05:00"
+  },
+  {
+   "code": "TVA",
+   "name": "Tennessee Valley Authority",
+   "tz": "America/Chicago",
+   "active": true,
+   "states": [
+    "Tennessee"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-06:00"
+  },
+  {
+   "code": "SOCO",
+   "name": "Southern Company",
+   "tz": "America/New_York",
+   "active": true,
+   "states": [
+    "Alabama",
+    "Georgia"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-05:00"
+  },
+  {
+   "code": "FPL",
+   "name": "Florida Power & Light",
+   "tz": "America/New_York",
+   "active": true,
+   "states": [
+    "Florida"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-05:00"
+  },
+  {
+   "code": "DUK",
+   "name": "Duke Energy Carolinas",
+   "tz": "America/New_York",
+   "active": true,
+   "states": [
+    "North Carolina",
+    "South Carolina"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-05:00"
+  },
+  {
+   "code": "NYIS",
+   "name": "New York ISO",
+   "tz": "America/New_York",
+   "active": true,
+   "states": [
+    "New York"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-05:00"
+  },
+  {
+   "code": "ISNE",
+   "name": "ISO New England",
+   "tz": "America/New_York",
+   "active": true,
+   "states": [
+    "Connecticut",
+    "Maine",
+    "Massachusetts",
+    "New Hampshire",
+    "Rhode Island",
+    "Vermont"
+   ],
+   "latest_data_ts": "2026-11-10T23:00:00-05:00"
+  }
+ ],
+ "states": {
+  "01": {
+   "name": "Alabama",
+   "region": "SOCO"
+  },
+  "02": {
+   "name": "Alaska",
+   "region": null
+  },
+  "04": {
+   "name": "Arizona",
+   "region": "AZPS"
+  },
+  "05": {
+   "name": "Arkansas",
+   "region": "MISO"
+  },
+  "06": {
+   "name": "California",
+   "region": "CISO"
+  },
+  "08": {
+   "name": "Colorado",
+   "region": "PSCO"
+  },
+  "09": {
+   "name": "Connecticut",
+   "region": "ISNE"
+  },
+  "10": {
+   "name": "Delaware",
+   "region": "PJM"
+  },
+  "11": {
+   "name": "District of Columbia",
+   "region": "PJM"
+  },
+  "12": {
+   "name": "Florida",
+   "region": "FPL"
+  },
+  "13": {
+   "name": "Georgia",
+   "region": "SOCO"
+  },
+  "15": {
+   "name": "Hawaii",
+   "region": null
+  },
+  "16": {
+   "name": "Idaho",
+   "region": "IPCO"
+  },
+  "17": {
+   "name": "Illinois",
+   "region": "PJM"
+  },
+  "18": {
+   "name": "Indiana",
+   "region": "MISO"
+  },
+  "19": {
+   "name": "Iowa",
+   "region": "MISO"
+  },
+  "20": {
+   "name": "Kansas",
+   "region": "SWPP"
+  },
+  "21": {
+   "name": "Kentucky",
+   "region": "LGEE"
+  },
+  "22": {
+   "name": "Louisiana",
+   "region": "MISO"
+  },
+  "23": {
+   "name": "Maine",
+   "region": "ISNE"
+  },
+  "24": {
+   "name": "Maryland",
+   "region": "PJM"
+  },
+  "25": {
+   "name": "Massachusetts",
+   "region": "ISNE"
+  },
+  "26": {
+   "name": "Michigan",
+   "region": "MISO"
+  },
+  "27": {
+   "name": "Minnesota",
+   "region": "MISO"
+  },
+  "28": {
+   "name": "Mississippi",
+   "region": "MISO"
+  },
+  "29": {
+   "name": "Missouri",
+   "region": "MISO"
+  },
+  "30": {
+   "name": "Montana",
+   "region": "NWMT"
+  },
+  "31": {
+   "name": "Nebraska",
+   "region": "SWPP"
+  },
+  "32": {
+   "name": "Nevada",
+   "region": "NEVP"
+  },
+  "33": {
+   "name": "New Hampshire",
+   "region": "ISNE"
+  },
+  "34": {
+   "name": "New Jersey",
+   "region": "PJM"
+  },
+  "35": {
+   "name": "New Mexico",
+   "region": "PNM"
+  },
+  "36": {
+   "name": "New York",
+   "region": "NYIS"
+  },
+  "37": {
+   "name": "North Carolina",
+   "region": "DUK"
+  },
+  "38": {
+   "name": "North Dakota",
+   "region": "MISO"
+  },
+  "39": {
+   "name": "Ohio",
+   "region": "PJM"
+  },
+  "40": {
+   "name": "Oklahoma",
+   "region": "SWPP"
+  },
+  "41": {
+   "name": "Oregon",
+   "region": "BPAT"
+  },
+  "42": {
+   "name": "Pennsylvania",
+   "region": "PJM"
+  },
+  "44": {
+   "name": "Rhode Island",
+   "region": "ISNE"
+  },
+  "45": {
+   "name": "South Carolina",
+   "region": "DUK"
+  },
+  "46": {
+   "name": "South Dakota",
+   "region": "SWPP"
+  },
+  "47": {
+   "name": "Tennessee",
+   "region": "TVA"
+  },
+  "48": {
+   "name": "Texas",
+   "region": "ERCO"
+  },
+  "49": {
+   "name": "Utah",
+   "region": "PACE"
+  },
+  "50": {
+   "name": "Vermont",
+   "region": "ISNE"
+  },
+  "51": {
+   "name": "Virginia",
+   "region": "PJM"
+  },
+  "53": {
+   "name": "Washington",
+   "region": "BPAT"
+  },
+  "54": {
+   "name": "West Virginia",
+   "region": "PJM"
+  },
+  "55": {
+   "name": "Wisconsin",
+   "region": "MISO"
+  },
+  "56": {
+   "name": "Wyoming",
+   "region": "PACE"
+  }
+ }
+}

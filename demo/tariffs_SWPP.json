@@ -1,0 +1,31 @@
+[
+ {
+  "id": "flat_030",
+  "name": "Example flat rate ($0.30/kWh)",
+  "source": "Illustrative example, not a utility's price: enter your own",
+  "summer_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "seasons": {
+   "summer": [
+    {
+     "start": "00:00",
+     "end": "24:00",
+     "price": 0.3,
+     "label": "Flat"
+    }
+   ],
+   "winter": [
+    {
+     "start": "00:00",
+     "end": "24:00",
+     "price": 0.3,
+     "label": "Flat"
+    }
+   ]
+  }
+ }
+]
